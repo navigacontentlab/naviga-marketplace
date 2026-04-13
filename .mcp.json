@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "styleguide": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://sdps3zgufg.eu-central-1.awsapprunner.com/mcp"
+      ]
+    }
+  }
+}
